@@ -723,7 +723,7 @@ gap: 16px !important;
 <ul class="feature-list">
 <li data-icon="🎯">навчишся оцінювати ризики воєнного походження</li>
 <li data-icon="✅">зрозумієш, як діяти після сигналу небезпеки</li>
-<li data-icon="🛡️">вдитимешся безпечно поводитися під час пожежі та руйнувань</li>
+<li data-icon="🛡️">вчитимешся безпечно поводитися під час пожежі та руйнувань</li>
 <li data-icon="📞">навчишся взаємодіяти з екстреними службами</li>
 <li data-icon="🏆">отримаєш відзнаку за проходження</li>
 </ul>
@@ -829,45 +829,40 @@ gap: 16px !important;
 <section class="card hidden" id="s2Task1">
 <h2>📝 Завдання 1. Визнач фактори ризику в ситуації</h2>
 <div class="feedback feedback-warning mb-24">
-<strong>📌 Ситуація:</strong> Ти перебуваєш у школі під час уроку. Раптом лунає сигнал повітряної тривоги. Вчитель каже: "Усім тихо й швидко до укриття!"
+<strong>📌 Ситуація:</strong> Ти перебуваєш у школі під час уроку. Раптом лунає сигнал повітряної тривоги. Вчитель каже: «Усім тихо й швидко до укриття!»
 </div>
+
 <div class="theory-compact" style="background: linear-gradient(135deg, var(--theory-orange) 0%, #fed7aa 100%); border-color: #fdba74;">
-<h4>🔍 Обери елементи, які є факторами ризику в цій ситуації:</h4>
+<h4>🔍 Обери, що в цій ситуації свідчить про можливу небезпеку:</h4>
 </div>
+
 <div class="task-options" id="s2Task1Options">
-<div class="option" data-correct="false" onclick="toggleOption(this)" tabindex="0">
-<div class="option-checkbox"></div>
+
+<div class="option" data-correct="false" onclick="selectOption(this, 's2Task1Options')" tabindex="0" role="radio">
+<div class="option-radio"></div>
 <div class="option-text">
-<div class="option-label">🌤️ На вулиці сонячна погода</div>
-<div class="option-explanation">❌ Погода не є фактором ризику в цій ситуації</div>
+<div class="option-label">📚 У школі триває звичайний урок</div>
 </div>
 </div>
-<div class="option" data-correct="true" onclick="toggleOption(this)" tabindex="0">
-<div class="option-checkbox"></div>
+
+<div class="option" data-correct="false" onclick="selectOption(this, 's2Task1Options')" tabindex="0" role="radio">
+<div class="option-radio"></div>
 <div class="option-text">
-<div class="option-label">📍Ти перебуваєш у школі (громадське місце)</div>
-<div class="option-explanation">✅ Це фактор ДЕ ти перебуваєш</div>
+<div class="option-label">👩‍🏫 Учитель просить зберігати спокій</div>
 </div>
 </div>
-<div class="option" data-correct="true" onclick="toggleOption(this)" tabindex="0">
-<div class="option-checkbox"></div>
+
+<div class="option" data-correct="true" onclick="selectOption(this, 's2Task1Options')" tabindex="0" role="radio">
+<div class="option-radio"></div>
 <div class="option-text">
 <div class="option-label">⚠️ Лунає сигнал повітряної тривоги</div>
-<div class="option-explanation">✅ Це фактор ЩО відбувається</div>
 </div>
 </div>
-<div class="option" data-correct="true" onclick="toggleOption(this)" tabindex="0">
-<div class="option-checkbox"></div>
+
+<div class="option" data-correct="false" onclick="selectOption(this, 's2Task1Options')" tabindex="0" role="radio">
+<div class="option-radio"></div>
 <div class="option-text">
-<div class="option-label">🧠 Ти маєш швидко й спокійно рушити до укриття</div>
-<div class="option-explanation">✅ Це фактор ЯК ти дієш</div>
-</div>
-</div>
-<div class="option" data-correct="false" onclick="toggleOption(this)" tabindex="0">
-<div class="option-checkbox"></div>
-<div class="option-text">
-<div class="option-label">📚  Зараз урок математики</div>
-<div class="option-explanation">❌ Предмет уроку не впливає на ризик</div>
+<div class="option-label">🚶 Учні організовано виходять із класу</div>
 </div>
 </div>
 </div>
@@ -1517,8 +1512,8 @@ gap: 16px !important;
 <div id="s5DragItems">
 <div class="drag-item" draggable="true" data-category="personal">🧘 Зберігати спокій</div>
 <div class="drag-item" draggable="true" data-category="social">🚫 Не поширювати фейки</div>
-<div class="drag-item" draggable="true" data-category="personal">📜 Дотримуватись правил</div>
 <div class="drag-item" draggable="true" data-category="social">🤝 Підтримувати інших</div>
+<div class="drag-item" draggable="true" data-category="personal">📜 Дотримуватись правил</div>
 <div class="drag-item" draggable="true" data-category="personal">🚨 Реагувати на тривогу</div>
 <div class="drag-item" draggable="true" data-category="social">🤝 Допомагати організовано</div>
 </div>
@@ -1678,9 +1673,9 @@ gap: 16px !important;
 </div>
 </div>
 <div class="tip-card">
-💡 <strong>Кожен новий крок відкриває нові можливості.</strong><br>
-🌱 Знання, уважність і практика допомагають досягати успіху.<br>
-🚀 Продовжуй навчатися, і твої вміння ставатимуть ще сильнішими.
+💡 <strong>Це лише початок!</strong><br>
+🔄 Спробуй пройти тренажер ще раз — наступного разу результат буде кращим!<br>
+🛡️ Пам'ятай: безпека починається з тебе!
 </div>
 <div class="navigation">
 <button class="btn btn-warning" onclick="resetProgress()">🔄 Пройти ще раз</button>
